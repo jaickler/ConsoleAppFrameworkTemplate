@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "jaickler",
+  "classifications": [ "Common", "Console" ],
+  "identity": "Template.ConsoleAppFramework",
+  "name": "ConsoleAppFramework",
+  "shortName": "consoleappframework",
+  "sourceName":"ConsoleAppFrameworkTemplate",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
